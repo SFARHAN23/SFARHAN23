@@ -1,34 +1,23 @@
-# Farhan · Applied AI and Data Science
+# Hey, I’m Farhan
 
-I’m Syed Farhan Syed Sathik Basha, a final-year Computer Science and Engineering student at IIITDM Kancheepuram. I major in AI and study data science at IIT Madras. I graduate in May 2027.
+I’m in my final year of computer science at IIITDM Kancheepuram, majoring in AI. I’m also studying data science at IIT Madras.
 
-I work on reinforcement learning, applied AI and data analysis. I study how the choice of metric affects which model we select. In racing, the fastest policy wasn’t the most reliable. In federated learning, the most accurate model didn’t score highest across classes.
+I’m especially into reinforcement learning and data analysis. If you’re wondering why there are two racing projects on here, I ended up chasing two different questions.
 
-[LinkedIn](https://www.linkedin.com/in/syed-farhan-a3b0612b0/) · [Email](mailto:syfarhanlbk@gmail.com) · Open to 2027 graduate roles in the UAE
+## Can the car finish two laps? Can it go faster?
 
-## Racing agents and reinforcement learning
+In [AIRACE](https://github.com/SFARHAN23/AI-RACE), I trained a simulated RC car to drive using its speed, steering and distances to the track walls. One version was quicker on some tracks, but it finished less often overall. I went with the one that completed two consecutive laps at least once on 19 of the 22 tracks I tested.
 
-**[AIRACE](https://github.com/SFARHAN23/AI-RACE) · Learning to finish the race**
+For [GT3 racing](https://github.com/SFARHAN23/Reinforcement-learning), I focused on lap times. I started the agent off on individual corners before asking it to put a whole lap together.
 
-I trained a TD3 agent to steer and control speed from simulated LiDAR and vehicle state. Across 22 tracks, I chose the more reliable checkpoint over a faster alternative. It finished 75% of runs and completed two consecutive laps at least once on 19 tracks.
+## A few other things I’ve worked on
 
-**[GT3 racing](https://github.com/SFARHAN23/Reinforcement-learning) · From individual corners to full laps**
+- [Market basket analysis](https://github.com/SFARHAN23/Data-anaylsis-on-Market-Basis) — If two groceries often show up in the same basket, do people actually tend to buy them together, or are both just popular?
+- [EV charging anomaly detection](https://github.com/SFARHAN23/ev-charging-anomaly-detection) — We added simulated anomalies to workplace charging records to see which ones our models could spot.
+- [Federated learning for vehicular networks](https://github.com/SFARHAN23/federated-vehicular-detection) — We tried nine ways to train a model across simulated roadside units. The winner changed when we gave rare behaviors as much weight as common ones.
 
-I explored how vehicle physics, action constraints and a five-stage training curriculum shape a racing policy.
+I’ve also worked on [MRI segmentation](https://github.com/SFARHAN23/text-guided-brain-tumor-segmentation), [bone age prediction](https://github.com/SFARHAN23/bone-age-prediction) and [image watermarking](https://github.com/SFARHAN23/image-watermarking-study). Outside of model training, I’ve built a [LAN video chat app](https://github.com/SFARHAN23/lan-video-conferencing), written a [Battleship bot](https://github.com/SFARHAN23/battleship-ai-csp) and compared [gradient descent algorithms](https://github.com/SFARHAN23/Properties-of-sign-gradient-descent-algorithm).
 
-## Data analysis and machine learning
+---
 
-| Project | Question | Finding or method |
-|---|---|---|
-| [EV Charging Anomaly Detection](https://github.com/SFARHAN23/ev-charging-anomaly-detection) | Can we flag unusual EV charging sessions? | Two pipelines reached 96.3% and 95.0% F1 on injected anomalies. |
-| [Federated Learning for Vehicular Misbehavior Detection](https://github.com/SFARHAN23/federated-vehicular-detection) | How should roadside units weight delayed updates? | Equal weighting led on accuracy. Cosine weighting led on macro F1. |
-| [Market basket analysis](https://github.com/SFARHAN23/Data-anaylsis-on-Market-Basis) | Which groceries do shoppers buy together? | Association rules and customer segmentation with Python and PySpark. |
-
-## More projects to explore
-
-- **[Text-Guided Brain Tumor Segmentation](https://github.com/SFARHAN23/text-guided-brain-tumor-segmentation)** — Testing whether radiology text improves MRI segmentation.
-- **[Robust Image Watermarking with Deep Learning](https://github.com/SFARHAN23/image-watermarking-study)** — Recovering a 30-bit watermark after image edits.
-- **[Real-Time Video Conferencing over LAN](https://github.com/SFARHAN23/lan-video-conferencing)** — Group video calls, screen sharing and file transfers over a local network.
-- **[Bone age prediction](https://github.com/SFARHAN23/bone-age-prediction)** — Estimating skeletal age and developmental stage from hand X-rays.
-- **[Adaptive Battleship](https://github.com/SFARHAN23/battleship-ai-csp)** — Combining placement constraints with a targeting strategy that learns from previous shots.
-- **[Sign gradient descent](https://github.com/SFARHAN23/Properties-of-sign-gradient-descent-algorithm)** — Comparing how optimizers respond to noise and step size.
+I graduate in May 2027 and I’m looking for graduate roles in AI, data science or software engineering in the UAE. Feel free to [email me](mailto:syfarhanlbk@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/syed-farhan-a3b0612b0/).
